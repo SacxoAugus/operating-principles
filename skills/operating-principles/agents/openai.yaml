@@ -1,0 +1,6 @@
+interface:
+  display_name: "Operating Principles"
+  short_description: "Check scope and recovery before consequential changes"
+  default_prompt: "Use $operating-principles to assess the next action, verify its result and report any unresolved risk."
+policy:
+  allow_implicit_invocation: true
